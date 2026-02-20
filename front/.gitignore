@@ -22,3 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+*/mysql-workbench-community-8.0.46-macos-arm64.dmg
